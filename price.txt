@@ -1,0 +1,5 @@
+4;
+Coke;5;
+Doritos;8;
+Popcorn;10;
+Juice;6;

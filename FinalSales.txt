@@ -1,0 +1,4 @@
+avg of Popcorn: 61.9(not achieve)
+avg of Coke: 73.2(achieve)
+avg of Doritos: 82.9(achieve)
+avg of Juice: 89.9(achieve)
